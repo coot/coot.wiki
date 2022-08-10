@@ -1,3 +1,0 @@
-# Team A
-
-# Team B
